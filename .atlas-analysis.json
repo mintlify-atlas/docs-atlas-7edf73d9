@@ -1,0 +1,82 @@
+{
+  "projectType": "general",
+  "projectName": "nvim-luffy",
+  "projectDescription": "A modern Neovim configuration built with Lua and lazy.nvim plugin manager",
+  "theme": "mint",
+  "primaryColor": "#7c3aed",
+  "lightColor": "#a78bfa",
+  "darkColor": "#5b21b6",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "introduction",
+          "installation",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Configuration",
+        "pages": [
+          "configuration/overview",
+          "configuration/options",
+          "configuration/keymaps",
+          "configuration/autocommands"
+        ]
+      },
+      {
+        "group": "Plugins",
+        "pages": [
+          "plugins/overview",
+          "plugins/editor",
+          "plugins/navigation",
+          "plugins/lsp",
+          "plugins/git",
+          "plugins/ui"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "guides/customization",
+          "guides/adding-plugins",
+          "guides/keybindings"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Lazy-loaded plugin management with lazy.nvim",
+    "Full LSP support with Mason and nvim-lspconfig",
+    "Advanced file navigation with Telescope and Harpoon",
+    "Git integration with Neogit and Diffview",
+    "Smart autocompletion with nvim-cmp",
+    "Multiple colorscheme options",
+    "Custom keybindings and autocommands",
+    "Minimal statusline with custom winbar"
+  ],
+  "publicApiSurface": [
+    "leyland.core.options",
+    "leyland.core.keymaps",
+    "leyland.core.autocommands",
+    "leyland.lazy",
+    "leyland.lsp",
+    "leyland.plugins.telescope",
+    "leyland.plugins.harpoon",
+    "leyland.plugins.nvim-tree",
+    "leyland.plugins.lsp.lsp",
+    "leyland.plugins.lsp.mason",
+    "leyland.plugins.nvim-cmp",
+    "leyland.plugins.colorscheme",
+    "leyland.plugins.treesitter",
+    "leyland.plugins.formatting",
+    "leyland.plugins.neogit",
+    "leyland.plugins.diffview",
+    "leyland.plugins.flash",
+    "leyland.plugins.trouble",
+    "leyland.plugins.autopairs",
+    "leyland.plugins.alpha",
+    "leyland.plugins.snacks"
+  ]
+}
